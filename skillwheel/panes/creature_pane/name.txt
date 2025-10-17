@@ -1,0 +1,13 @@
+﻿Attribute
+Angriff
+Verteidigung
+Schaden
+Initiative
+Schnelligkeit
+Lebenspunkte
+Mana
+Schuss
+Wachstum pro Woche
+Kosten
+Stufe
+Fertigkeiten:

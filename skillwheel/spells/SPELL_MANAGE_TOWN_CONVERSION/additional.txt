@@ -1,0 +1,1 @@
+﻿Städte mit einem Kapitol können nicht umgewandelt werden. Alle Gebäude, abgesehen von Sondergebäuden, werden neu gebaut, Behausungspopulation wird auf eine Woche reduziert. Maximale Anzahl für Kreaturen-Behausungen der Stufe 1-3 sind 2 pro Stufe. Maximale Anzahl für Stufe 4-7 Militärstationen ist 4.

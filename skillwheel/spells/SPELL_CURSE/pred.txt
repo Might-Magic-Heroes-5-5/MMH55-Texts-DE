@@ -1,0 +1,2 @@
+﻿Kreatur max Schaden = min Sch + (max Sch - min Sch)*<value=damage>.
+Dauer: <value=duration> Runden.

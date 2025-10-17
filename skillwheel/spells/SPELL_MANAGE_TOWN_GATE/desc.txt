@@ -1,0 +1,1 @@
+﻿Wenn "Stadt-Verwaltung" irgendwo auf der Abenteuerkarte benutzt wird kann der Held den "Stadt-Portal"-Zauber benutzen. Dies ist eine fortgeschrittene Version des "Stadttor"-Zaubers und erlaubt dem Helden sich in jede beliebige eigene Stadt mit einer Stufe 5 Magiergilde zu teleportieren. Der Zauber geht die Städte eine nach der anderen durch.

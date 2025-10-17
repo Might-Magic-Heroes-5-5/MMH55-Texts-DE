@@ -1,0 +1,3 @@
+﻿Eine Grupp von <value2> Kreaturen wird beschworen.
+
+Formel = SQRT(<value3>*<value4>)*(3 + <value5>)/<value6>

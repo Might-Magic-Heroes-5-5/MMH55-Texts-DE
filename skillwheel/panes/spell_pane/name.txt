@@ -1,0 +1,15 @@
+﻿Eigenschaften
+Stufe
+Keine
+Einfach
+Geübt
+Meisterlich
+Meisterschaftsstufe
+Manakosten
+Zauberkraft
+Linke/Rechte Maustaste um Zauberkraft um 1/10 zu erhöhen. Mittlere Maustaste zum zurücksetzen.
+Anforderung
+Kollektive Version
+Aufgeladene Version
+Heldenstufe für aufgeladene Schadensberechnung. Linke/Rechte Maustaste um die Stufe um 1/10 zu erhöhen. Mittlere Maustaste zum zurücksetzen.
+Bevorzugte Schulen

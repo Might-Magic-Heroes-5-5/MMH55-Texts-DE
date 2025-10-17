@@ -1,0 +1,2 @@
+﻿Formel ist <koef>*F*(Zauberkraft+<flat>)
+F is die Quadratwurzel der getöteten Kreaturen multipliziert mit ihrer Stufe. Beispiele: Paladin is 6 Frags, Teufel ist 7 Frags, Gremlin ist 1 Frag, usw.

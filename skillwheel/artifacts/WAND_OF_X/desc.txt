@@ -1,0 +1,5 @@
+﻿+2 Zauberkraft
+
+Gestattet das Wirken von Zaubern mit diesem Stab und mit Geübter Meisterschaft (wenn die Meisterschaft des Helden nicht größer ist). Die Anzahl der Anwendungen des Stabes ist begrenzt, kann aber in jeder Magiergilde wieder aufgeladen werden. Die möglichen Zauber sind: "Wespenschwarm" (6), "Feuerball" (4), "Eisblitz" (6), "Verwirrung" (6), "Arkaner Kristall" (5), "Teleportation" (3), "Reinigung" (3), "Erdbeben" (5), "Geschosse Ablenken" (6), "Verzweiflung" (5).
+
+Häuptlinge können den Zauber nicht wirken erhalten aber den Kauberkraft Bonus.

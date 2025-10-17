@@ -1,0 +1,1 @@
+﻿Kreatur-Schnelligkeit erhöht um <value>.
