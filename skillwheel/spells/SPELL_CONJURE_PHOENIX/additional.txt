@@ -1,0 +1,1 @@
+﻿Lebenspunkte = 200 + 30*ZK + 10*Heldenstufe + 0*WI; Min Schaden = 0 + 15*ZK + 0*Heldenstufe; Max Schaden = 0 + 22*ZK + 0*Heldenstufe; Angriff = 10 + 1*ZK + 0*Heldenstufe; Verteidigung = 10 + 1*ZK + 0*Heldenstufe; Initiative = 14 + 0.05*ZK + 0*Heldenstufe; Schnelligkeit = 6 + 0.075*ZK + 0*Heldenstufe.	

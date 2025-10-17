@@ -1,0 +1,1 @@
+﻿Gouverneur-Erfahrung = (Stadtstufe*10) + (1 + Heldenstufe/10)*Heldenstufe^2

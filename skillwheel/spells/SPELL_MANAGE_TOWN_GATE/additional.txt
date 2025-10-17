@@ -1,0 +1,1 @@
+﻿Entferne Helden oder Armee aus der Garnison der Ziel-Stadt oder der teleportierende Held wird sie überlappen.

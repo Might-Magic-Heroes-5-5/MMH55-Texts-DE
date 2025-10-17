@@ -1,0 +1,6 @@
+﻿Beschwörung
+Linke/Rechte Maustaste um den Wert um 1/10 zu erhöhen. Mittlere Maustaste zum zurücksetzen.
+Linke/Rechte Maustaste um den Wert um 1 zu erhöhen. Mittlere Maustaste zum zurücksetzen.
+Heldenstufe, Linke/Rechte Maustaste um den Wert um 1/10 zu erhöhen. Mittlere Maustaste zum zurücksetzen.
+Menge an Drachenblutkristallen
+Magiergilden-Stufe

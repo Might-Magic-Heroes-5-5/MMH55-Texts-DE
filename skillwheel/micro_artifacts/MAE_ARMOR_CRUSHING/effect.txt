@@ -1,0 +1,1 @@
+﻿Jeder Treffer senkt die Verteidigung der feidlichen Kreatur um <value>.

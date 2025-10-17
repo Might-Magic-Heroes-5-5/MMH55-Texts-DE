@@ -1,0 +1,2 @@
+﻿Schaden ist geändert um <value=enchant>%.
+Dauer: <value=duration> Aktion.

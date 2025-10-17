@@ -1,0 +1,12 @@
+﻿Fraktionsklassen
+Linke/Rechte Maustaste um den Wert um 1/10 zu erhöhen. Mittlere Maustaste zum zurücksetzen.
+Linke/Rechte Maustaste um die Stufe um 1/10 zu erhöhen. Mittlere Maustaste zum zurücksetzen.
+2.5%*(Angriff-Verteidigung)*Angriff-Fertigkeit[10%/15%/20%] Schadensbonus
+2.5%*(Verteidigung-Angriff)*Verteidigung-Fertigkeit[5%/10%/15%] Schadensreduktion
+Helden-Mana
+Zauber:
+Helden laden
+Vorlage wählen
+Zurück
+Löschen
+Bist du sicher?

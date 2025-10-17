@@ -1,0 +1,1 @@
+﻿Effektive Zauberkraft ist 1/<value=damage> der Zauberkraft des Helden.

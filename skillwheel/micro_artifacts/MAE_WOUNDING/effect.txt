@@ -1,0 +1,1 @@
+﻿Kreatur-Schaden erhöht um <value>.
